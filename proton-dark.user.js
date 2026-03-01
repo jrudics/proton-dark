@@ -7,8 +7,8 @@
 // @match        https://docs.proton.me/*
 // @match        https://proton.me/drive/*
 // @run-at       document-start
-// @updateURL    https://raw.githubusercontent.com/jrudics/proton-dark/main/proton-dark.user.js
-// @downloadURL  https://raw.githubusercontent.com/jrudics/proton-dark/main/proton-dark.user.js
+// @updateURL    https://github.com/jrudics/proton-dark/raw/refs/heads/main/proton-dark.user.js
+// @downloadURL  https://github.com/jrudics/proton-dark/raw/refs/heads/main/proton-dark.user.js
 // @grant        GM_addStyle
 // ==/UserScript==
 
